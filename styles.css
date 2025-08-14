@@ -1,19 +1,76 @@
-.example {
-  display: grid;
-  transition: all .5s;
-  -webkit-user-select: none;
-     -moz-user-select: none;
-      -ms-user-select: none;
-          user-select: none;
-  background: linear-gradient(to bottom, white, black);
+
+
+body {
+  height: 200vh;
+}
+.box-1 {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(to bottom, red, blue);
+  position: fixed;
+  top: 0;
+  /* z-index: 1000; */
 }
 
-h2 {
-  display: grid;
-  gap: 5px;
-  -webkit-user-select: none;
-     -moz-user-select: none;
-      -ms-user-select: none;
-          user-select: none;
+
+.box-2 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: sticky;
+  top: 0;
+  left: 200px;
+}
+
+
+li::marker {
+  color: orange;
 
 }
+
+li:last-child::after {
+  content: " ✅";
+}
+
+a:link {
+  color: red;
+}
+
+a:hover {
+  color: indigo;
+}
+
+a:active {
+  color: grey;
+}
+
+a:visited {
+  color: black;
+}
+
+a:nth-child(2) {
+  color: green;
+}
+
+.box-2 {
+  transition: all 0.5s ease-in-out 1s;
+}
+
+.box-2:hover {
+  background-color: black;
+  width: 200px;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100px);
+  }
+}
+
+/* .box-1 {
+  animation: slide 2s infinite;
+  animation-direction: alternate;
+} */
